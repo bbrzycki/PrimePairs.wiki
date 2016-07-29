@@ -1,6 +1,6 @@
 Welcome to the PrimePairs wiki!
 
-PrimePairs is a project built to investigate a conjecture on prime numbers, which states:
+#### PrimePairs is a project built to investigate a conjecture on prime numbers, which states:
 > For every prime number *p*, there exists another prime *q* such that *p* - *q* = 2^*n* for some integer *n*.
 
 #### The premise
